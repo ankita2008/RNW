@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- FONT AWESOME -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-main">
+        <div class="nav-select">
+          <select class="nav-select1">
+            <option selected>Selected City:Surat</option>
+            <option>Ahemdabad</option>
+            <option>Rajkot</option>
+            <option>Amreli</option>
+            <option>Navasari</option>
+            <option>Vidyanagar</option>
+            <option>Bhavanagar</option>
+            <option>Gandhinagar</option>
+            <option>Bharuch</option>
+          </select>
+
+          <select class="nav-select2">
+            <option>Select Language</option>
+            <option>Aari</option>
+            <option>Abanyom</option>
+            <option>Abaza</option>
+            <option>Abkhaz</option>
+            <option>Abui</option>
+            <option>Belarusian</option>
+            <option>Bashkir</option>
+            <option>Bambara</option>
+            <option>Balochi</option>
+            <option>Bemba</option>
+            <option>Cantonese</option>
+            <option>Catalan</option>
+            <option>Cebuano</option>
+            <option>Chechen</option>
+            <option>Cherokee</option>
+            <option>Danish</option>
+            <option>Dari</option>
+            <option>Dutch</option>
+            <option>Dzongkha</option>
+            <option>Dinka</option>
+            <option>English</option>
+            <option>Estonian</option>
+            <option>Ewe</option>
+            <option>Esperanto</option>
+            <option>Efik</option>
+            <option>French</option>
+            <option>Finnish</option>
+            <option>Fula</option>
+            <option>Faroese</option>
+            <option>Fijian</option>
+            <option>German</option>
+            <option>Greek</option>
+            <option>Georgian</option>
+            <option>Gujarati</option>
+            <option>Gilbertese</option>
+            <option>Hindi</option>
+            <option>Hebrew</option>
+            <option>Haitian Creole</option>
+            <option>Hausa</option>
+            <option>Hmong</option>
+            <option>Italian</option>
+            <option>Igbo</option>
+            <option>Indonesian</option>
+            <option>Inuktitut</option>
+            <option>Ilocano</option>
+            <option>Japanese</option>
+            <option>Javanese</option>
+            <option>Judeo-Spanish</option>
+            <option>Jingpho</option>
+            <option>Jèrriais</option>
+            <option>Korean</option>
+            <option>Kannada</option>
+            <option>Kazakh</option>
+            <option>Kurdish</option>
+            <option>Kinyarwanda</option>
+            <option>Latin</option>
+            <option>Lao</option>
+            <option>Lithuanian</option>
+            <option>Luganda</option>
+            <option>Lombard</option>
+            <option>Mandarin</option>
+            <option>Marathi</option>
+            <option>Malay</option>
+            <option>Maori</option>
+            <option>Malagasy</option>
+            <option>Nepali</option>
+            <option>Norwegian</option>
+            <option>Navajo</option>
+            <option>Ndebele</option>
+            <option>Nigerian Pidgin</option>
+            <option>Oromo</option>
+            <option>Ojibwe</option>
+            <option>Occitan</option>
+            <option>Odia</option>
+            <option>Ossetian</option>
+            <option>Polish</option>
+            <option>Pashto</option>
+            <option>Punjabi</option>
+            <option>Persian</option>
+            <option>Portuguese</option>
+            <option>Quechua</option>
+            <option>Q'eqchi'</option>
+            <option>Quiché</option>
+            <option>Quinault</option>
+            <option>Quenya</option>
+            <option>Russian</option>
+            <option>Romanian</option>
+            <option>Rundi</option>
+            <option>Romani</option>
+            <option>Rapa Nui</option>
+            <option>Spanish</option>
+            <option>Swahili</option>
+            <option>Serbian</option>
+            <option>Sindhi</option>
+            <option>Sundanese</option>
+            <option>Tamil</option>
+            <option>Turkish</option>
+            <option>Telugu</option>
+            <option>Tigrinya</option>
+            <option>Tahitian</option>
+            <option>Ukrainian</option>
+            <option>Urdu</option>
+            <option>Uyghur</option>
+            <option>Uzbek</option>
+            <option>Umbundu</option>
+            <option>Vietnamese</option>
+            <option>Venda</option>
+            <option>Votic</option>
+            <option>Volapük</option>
+            <option>Vlax Romani</option>
+            <option>Welsh</option>
+            <option>Wolof</option>
+            <option>Waray</option>
+            <option>Warlpiri</option>
+            <option>Western Frisian</option>
+            <option>Xhosa</option>
+            <option>Xiang</option>
+            <option>Xerénte</option>
+            <option>Xinca</option>
+            <option>Xakriabá</option>
+            <option>Yoruba</option>
+            <option>Yiddish</option>
+            <option>Yakut</option>
+            <option>Yucatec Maya</option>
+            <option>Yamato</option>
+            <option>Zulu</option>
+            <option>Zapotec</option>
+            <option>Zarma</option>
+            <option>Zaza</option>
+            <option>Zeelandic</option>
+            <option>Zhuang</option>
+            <option>Zoque</option>
+            <option>Zigula</option>
+            <option>Zamboanga Chavacano</option>
+            <option>Zan Gula</option>
+          </select>
+        </div>
+
+        <div class="nav-marquee">
+          <marquee>
+            <i class="fa-solid fa-phone"></i
+            ><span>RW1(A K Road) : +91 79847 11520</span>
+            <i class="fa-solid fa-phone"></i
+            ><span>RW2(A K Road) : +91 79847 11520</span>
+            <i class="fa-solid fa-phone"></i
+            ><span>RW3(A K Road) : +91 79847 11520</span>
+            <i class="fa-solid fa-phone"></i
+            ><span>RW4(A K Road) : +91 79847 11520</span>
+            <i class="fa-solid fa-phone"></i
+            ><span>RW5(A K Road) : +91 79847 11520</span>
+            <i class="fa-solid fa-phone"></i
+            ><span>RW6(A K Road) : +91 79847 11520</span>
+            <i class="fa-solid fa-phone"></i
+            ><span>RW7(A K Road) : +91 79847 11520</span>
+          </marquee>
+        </div>
+      </div>
+    </nav>
+
+    <nav>
+      <div class="navbar">
+        <div class="nav2-logo">
+          <img src="/img/rnw-logo.png" height="50px" width="200px" />
+        </div>
+        <ul class="nav-links">
+          <li><a href="#" class="navbar-link">Home</a></li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">STD 10th & 12th</a
+            ><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu2">
+              <div class="column">
+                <a href="#">ITA-CS+</a>
+                <a href="#">Animation & VFX 2 Year</a>
+                <a href="#">Business Adminstration Commerce</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">Career Courses</a
+            ><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu">
+              <div class="column">
+                <h4>Designing</h4>
+                <a href="#">Master in Graphic Design</a>
+                <a href="#">Master in UI/UX & Graphic Design</a>
+                <a href="#">UI/UX Design course</a>
+                <a href="#">Master in Game Design</a>
+                <hr />
+                <h4>Visualization</h4>
+                <a href="#">Master in Animation</a>
+                <a href="#">Animation & VFX 2 year</a>
+              </div>
+              <div class="column">
+                <h4>Coding & Programming</h4>
+                <a href="#">Master in Web Designing</a>
+                <a href="#">Master in Front End Developing</a>
+                <a href="#">Master in Web Development</a>
+                <a href="#">Full Stack Development</a>
+                <a href="#">Master in Android Development</a>
+                <a href="#">Master in iOS Development</a>
+                <a href="#">Master in Game Development</a>
+                <a href="#">Master in Flutter</a>
+                <a href="#">Advance in Python</a>
+                <a href="#">Cyber Security</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">Courses</a
+            ><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu1">
+              <div class="column">
+                <h4>Programming</h4>
+                <a href="#">Java</a>
+                <a href="#">Android</a>
+                <a href="#">iOS</a>
+                <a href="#">React Native</a>
+                <a href="#">React.JS</a>
+                <a href="#">Node.ja</a>
+                <a href="#">PHP</a>
+                <a href="#">Unity C# Script</a>
+                <a href="#">Angular JS</a>
+                <a href="#">Laravel</a>
+                <a href="#">Pyhton</a>
+              </div>
+              <div class="column">
+                <h4>Graphic Design</h4>
+                <a href="#">Photoshop</a>
+                <a href="#">Illustrator</a>
+                <a href="#">Figma</a>
+                <a href="#">Corel Draw</a>
+                <a href="#">After Effects</a>
+                <a href="#">Poster Designing</a>
+                <hr />
+                <h4>Video Editing</h4>
+                <a href="#">Video Editing</a>
+                <a href="#">Davinci Resolve Courese</a>
+              </div>
+              <div class="column">
+                <h4>Short Term</h4>
+                <a href="#">Microsoft Office</a>
+                <a href="#">Full Stack Development</a>
+                <a href="#">Bootcamp</a>
+                <a href="#">Data Analysis</a>
+                <a href="#">Autodesk Autocad course</a>
+                <a href="#">Digital Marketing</a>
+                <a href="#">Visual Effects Course</a>
+                <hr />
+                <h4>Frontend Coding</h4>
+                <a href="#">Bootstrap</a>
+                <a href="#">HTML5 CSS3</a>
+              </div>
+              <div class="column">
+                <h4>Project training</h4>
+                <a href="#">PHP</a>
+                <a href="#">Android Training</a>
+                <a href="#">iOS</a>
+                <a href="#">Java</a>
+                <a href="#">Flutter</a>
+                <a href="#">Python</a>
+                <hr />
+                <h4>Foundation Courses</h4>
+                <a href="#">CCC</a>
+                <a href="#">C & C++</a>
+                <a href="#">Software Development Foundation</a>
+              </div>
+              <div class="column">
+                <h4>Corporate Training</h4>
+                <a href="#">Public Speaking Course</a>
+                <a href="#">Entrepreneurship Bootcamp</a>
+                <hr />
+                <h4>Next-GEN technologies</h4>
+                <a href="#">Data Science & AI-ML Python</a>
+                <a href="#">AR-VR</a>
+                <hr />
+                <h4>Accounting</h4>
+                <a href="#">Diploma in Practical Accounting & Taxation</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">About Us</a
+            ><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu3">
+              <div class="column">
+                <a href="#">Group of Institute</a>
+                <a href="#">Career with us</a>
+                <a href="#">Affilation/Authorition</a>
+                <a href="#">Press Notes</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">Student Corner</a
+            ><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu4">
+              <div class="column">
+                <h4>Apply Job</h4>
+                <a href="#">Placement</a>
+                <a href="#">Company Visit</a>
+                <a href="#">Expert Session</a>
+                <a href="#">Placement Drive</a>
+                <a href="#">Grievence</a>
+                <a href="#">Why i choose RNW</a>
+                <a href="#">Placement Partners</a>
+                <a href="#">Student Works</a>
+              </div>
+            </div>
+          </li>
+
+          <li><a href="#" class="navbar-link">Contact Us</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- IMG SECTION  -->
+
+    <section>
+      <div class="main-section">
+        <div class="main-left">
+          <h1>12 Months</h1>
+          <h1>Ethical Hacking Course</h1>
+          <p>
+            Master the skills of programming browsers, servers, and databases
+            with our experts while working on live projects.
+          </p>
+          <h3>Job Support</h3>
+          <span>Experienced Tutors</span><br />
+          <span>Rich Learning Content</span><br />
+          <span>Practical-based Teching Approach</span><br />
+          <span>Industry-oriented Projects</span><br /><br />
+          <button class="left-btn">Apply Now</button>
+          <button class="left-btn1">Watch The Intro Project</button>
+        </div>
+        <div class="main-right">
+          <img src="./img/back.png" height="400px" width="400px" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About ITA -->
+
+    <section>
+      <div class="main-about">
+        <div class="main-left">
+          <img src="./img/r5.jpg" />
+        </div>
+        <div class="main-right-about">
+          <h1>About ITA-CS+ Course</h1>
+          <p>
+            ITA CS+ (I.T. Administrator and Cyber Security) course which covers
+            Mobile, Internet, Banking, Money Transfer etc. and the basic 5
+            factors i.e. Hardware, Network, Server, Cloud and Security
+            responsible for any other digital transaction (Digital Transfer)
+            through which we can do easy transactions without any fear by
+            knowing the location, time. And the study of which is basically
+            called ITA CS+ Expert. In this program, students start from the
+            basic level of computer understanding and progress through
+            internationally recognized curricula like CompTIA A+, CompTIA
+            Network+, Cisco, Microsoft, AWS, Google, and Cyber Security.
+            Industry experts guide them through live projects, preparing
+            students for international job opportunities or business ventures.
+            This course opens doors to the latest advancements in the world of
+            technology, making it an excellent starting point for students
+            interested in computer and network technologies. It serves as a
+            launchpad for students to become IT Administrators & Cyber Security
+            Specialists, fostering a highly rewarding career. Rednwhite also has
+            <a href="#" class="span-link">Cyber Security Course in Ahmedabad.</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why ITA -->
+
+    <section>
+      <div class="card-box">
+         <div class="card">
+           <h1>01</h1>
+           <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptate, delectus!</p>
+         </div>
+         <div class="card">
+          <h1>02</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, molestiae!</p>
+         </div>
+         <div class="card">
+          <h1>03</h1>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit, et.</p>
+         </div>
+         <div class="card">
+          <h1>04</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum, ducimus?</p>
+         </div>
+      </div>
+    </section>
+
+    <!-- CONTACT US DETAILS -->
+
+    <section>
+      <h1>Why ITA-CS+ in RNW?</h1>
+      <p>An organization trusted by parents and students for over 15 years.</p>
+      <p>100% job Assistance.</p>
+      <p>Live Training by subject expert teachers. From someone working in the industry</p>
+      <p>Up to 5 years of Support liability</p>
+    </section>
+
+    <!-- FOOTER SECTION -->
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>CONTACT US</h3>
+          <ul>
+            <li>
+              Our Branches
+              <ul class="branches">
+                <li><i class="fa-solid fa-caret-right"></i> A K Road</li>
+                <li><i class="fa-solid fa-caret-right"></i> Yogi Chowk</li>
+                <li><i class="fa-solid fa-caret-right"></i> Sarthana</li>
+                <li><i class="fa-solid fa-caret-right"></i> Mota Varachha</li>
+                <li><i class="fa-solid fa-caret-right"></i> Ved Road</li>
+                <li><i class="fa-solid fa-caret-right"></i> Adajan</li>
+                <li><i class="fa-solid fa-caret-right"></i> Dindoli</li>
+                <li><i class="fa-solid fa-caret-right"></i> Vesu</li>
+              </ul>
+            </li>
+            <li><i class="fas fa-phone"></i> +91 7878 444 333</li>
+            <li>
+              <i class="fa-solid fa-mobile-screen-button"></i> Franchise
+              Information
+            </li>
+            <li><i class="fas fa-envelope"></i> info@rnwmultimedia.edu.in</li>
+          </ul>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-square-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-square-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-box">
+          <h3>TRENDING COURSE</h3>
+          <ul>
+            <li><i class="fa-solid fa-caret-right"></i> PHP</li>
+            <li>
+              <i class="fa-solid fa-caret-right"></i> Project Training Surat
+            </li>
+            <li>
+              <i class="fa-solid fa-caret-right"></i> Android Training Course
+            </li>
+            <li>
+              <i class="fa-solid fa-caret-right"></i> Web Designing Training
+              Course
+            </li>
+            <li>
+              <i class="fa-solid fa-caret-right"></i> Full Stack Development
+              Course
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-box">
+          <h3>IMPORTANT PAGES</h3>
+          <ul>
+            <li><i class="fa-solid fa-caret-right"></i>Home</li>
+            <li><i class="fa-solid fa-caret-right"></i> Contact Us</li>
+            <li><i class="fa-solid fa-caret-right"></i> About Us</li>
+            <li><i class="fa-solid fa-caret-right"></i> Blog</li>
+            <li><i class="fa-solid fa-caret-right"></i> Events</li>
+            <li><i class="fa-solid fa-caret-right"></i> Approval</li>
+            <li><i class="fa-solid fa-caret-right"></i> Students T&C</li>
+            <li><i class="fa-solid fa-caret-right"></i> Sitemap</li>
+            <li><i class="fa-solid fa-caret-right"></i> Cities Sitemap</li>
+            <li><i class="fa-solid fa-caret-right"></i> Student Login</li>
+          </ul>
+        </div>
+
+        <div class="footer-box">
+          <h3>BE RECRUITER</h3>
+          <ul>
+            <li>
+              <i class="fa-solid fa-address-card"></i> Company Login/Register
+            </li>
+            <li><i class="fa-solid fa-hand-holding-hand"></i> Company T&C</li>
+            <li>
+              <i class="fa-solid fa-address-card"></i> Placement Student Login
+            </li>
+            <li>
+              <i class="fa-solid fa-hand-holding-hand"></i> Placement Student
+              T&C
+            </li>
+            <li><i class="fas fa-phone"></i> +91 93313 13196</li>
+            <li>
+              <i class="fas fa-envelope"></i> placement@rnwmultimedia.edu.in
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          © Copyright 2025. Red & White Education PVT LTD. All Rights Reserved.
+        </p>
+        <a href="#" class="cert-link">Certificate Verification</a>
+        <div class="whatsapp-float"></div>
+      </div>
+    </footer>
+  </body>
+</html>

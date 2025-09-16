@@ -1,0 +1,1058 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.nav-main{
+    background-color: red;
+    height: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    /* padding-top: 5px; */
+    align-items: center;
+}
+.nav-select1{
+    background-color: red;
+    color: white;
+    border: 1px solid white;
+    text-align: center;
+    /* width: 150px; */
+    width: 200px;
+    /* font-weight: bold; */
+}
+.nav-select1 option{
+  background-color: white;
+  color: black;
+}
+.nav-select2{
+    background-color: red;
+    color: white;
+    text-align: center;
+    border: 1px solid white;
+     width: 200px;
+}
+.nav-select2 option{
+  background-color: white;
+  color: black;
+}
+.nav-marquee{
+   width: 500px;
+   color: white;
+}
+.fa-phone{
+    /* padding-left: 10px; */
+    padding-right: 10px;
+}
+
+/* NAVBAR2 SECTION COURIER COURCES*/
+
+.navbar{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F5F5F5;
+}
+
+/* .nav3-logo{
+    
+       position: relative;
+       left: 10%;
+
+    } */
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.navbar-link{
+  color: black;
+}
+.navbar-link:hover{
+  color: red;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+  font-weight: 500;
+}
+/* Remove border around accordion items */
+.accordion-item {
+  border: none;
+}
+
+/* Remove bottom border of accordion button */
+.accordion-button {
+  border: none;
+  box-shadow: none; /* Removes the focus outline */
+}
+
+/* Remove focus ring */
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+
+.dropdown:hover .dropdown-menu {
+  display: flex;
+}
+
+/* CAREER COURSES */
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -100px;
+  /* right: 100px; */
+  background-color: #FFFFFF;
+  padding: 20px;
+  width: 600px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.dropdown-menu .column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 20px;
+}
+
+.dropdown-menu h4 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #d60000;
+}
+
+.dropdown-menu a {
+  margin: 5px 0;
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu a:hover {
+  text-decoration: underline;
+}
+
+.dropdown-menu hr {
+  margin: 15px 0;
+}
+
+.dropdown-menu {
+  display: none;
+  flex-direction: row;
+}
+
+/* DROPDOWN 2 COURCES */
+
+.dropdown:hover .dropdown-menu1 {
+  display: flex;
+}
+
+.dropdown-menu1 {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -500px;
+  /* right: 100px; */
+  background-color: #FFFFFF;
+  padding: 20px;
+  width: 800px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  /* z-index: 1000; */
+}
+
+.dropdown-menu1 .column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 20px;
+}
+
+.dropdown-menu1 h4 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #d60000;
+}
+
+.dropdown-menu1 a {
+  margin: 5px 0;
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu1 a:hover {
+  text-decoration: underline;
+}
+
+.dropdown-menu1 hr {
+  margin: 15px 0;
+}
+
+.dropdown-menu1 {
+  display: none;
+  flex-direction: row;
+}
+
+/* DROPDOWN2 STD 10&12 */
+
+.dropdown:hover .dropdown-menu2 {
+  display: flex;
+}
+
+.dropdown-menu2 {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  /* right: 100px; */
+  background-color: #FFFFFF;
+  padding: 20px;
+  width: 350px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  /* z-index: 1000; */
+}
+
+.dropdown-menu2 .column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 20px;
+}
+
+.dropdown-menu2 h4 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #d60000;
+}
+
+.dropdown-menu2 a {
+  margin: 5px 0;
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu2 a:hover {
+  text-decoration: underline;
+}
+
+.dropdown-menu2 hr {
+  margin: 15px 0;
+}
+
+.dropdown-menu2 {
+  display: none;
+  flex-direction: row;
+}
+
+/* DROPDOWN 3 ABOUT US */
+
+.dropdown:hover .dropdown-menu3 {
+  display: flex;
+}
+
+.dropdown-menu3 {
+  display: none;
+  position: absolute;
+  top: 100%;
+  /* background-color: white; */
+  left: 0;
+  /* right: 100px; */
+  background-color: #FFFFFF;
+  padding: 20px;
+  width: 350px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  /* z-index: 1000; */
+}
+
+.dropdown-menu3 .column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 20px;
+}
+
+.dropdown-menu3 h4 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #d60000;
+}
+
+.dropdown-menu3 a {
+  margin: 5px 0;
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu3 a:hover {
+  text-decoration: underline;
+}
+
+.dropdown-menu3 hr {
+  margin: 15px 0;
+}
+
+.dropdown-menu3 {
+  display: none;
+  flex-direction: row;
+}
+
+/* Student Corner */
+
+.dropdown:hover .dropdown-menu4 {
+  display: flex;
+}
+
+.dropdown-menu4 {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  /* right: 100px; */
+  /* background-color: white; */
+  background-color: #FFFFFF;
+  /* border: 1px solid #ccc; */
+  padding: 20px;
+  width: 350px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  /* z-index: 1000; */
+}
+
+.dropdown-menu4 .column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 20px;
+}
+
+.dropdown-menu4 h4 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #d60000;
+}
+
+.dropdown-menu4 a {
+  margin: 5px 0;
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu4 a:hover {
+  text-decoration: underline;
+}
+
+.dropdown-menu4 hr {
+  margin: 15px 0;
+}
+
+.dropdown-menu4 {
+  display: none;
+  flex-direction: row;
+}
+.d-link{
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+  display: block;
+}
+.d-link:hover {
+  text-decoration: underline;
+}
+.d-hr {
+  margin: 15px 0;
+}
+.nav2-logo{
+  margin-left: 1%;
+}
+
+@media (min-width:992px) {
+  .nav-links {
+  list-style: none;
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 8px;
+  /* margin-right: 1%; */
+  
+}
+.navbar-link{
+  color: black;
+}
+.navbar-link:hover{
+  color: red;
+}
+
+.nav-links li {
+  position: relative;
+
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+}
+}
+
+/* IMG SECTION */
+
+.main-section{
+    height: 550px;
+    width: 100%;
+    background-image: url('/img/rnw_web_slider.png');
+    background-repeat: no-repeat;
+    background-size: 100% 550px;
+}
+
+/* COUNT SECTION */
+
+.main-count{
+  min-height: 200px;
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #02395A;
+  justify-content: space-evenly;
+  text-align: center;
+  align-items: center;
+  color: rgb(233, 232, 232);
+}
+.fa-user{
+  font-size: 2em;
+}
+.fa-suitcase{
+  font-size: 2em;
+}
+.fa-building{
+  font-size: 2em;
+}
+.fa-certificate{
+  font-size: 2em;
+}
+.count-heading1{
+  font-size: 2em;
+}
+.count-prg1{
+  font-size: 2em;
+}
+
+/* RIGHT COURSE SECTION */
+
+.cource-right{
+  background-color: #F5F5F5;
+  align-items: center;
+  padding-bottom: 50px;
+}
+.course-heading1{
+  text-align: center;
+  padding-top: 50px;
+  font-size: 2em;
+  color: #343F52;
+
+}
+.course-boxline1{
+display: flex;
+flex-wrap: wrap;
+margin-top: 50px;
+justify-content: center;
+column-gap: 20px;
+}
+.course-boxline2{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+column-gap: 20px;
+margin-top: 20px;
+}
+.box{
+  height: 150px;
+  width: 150px;
+  border-radius: 5px;
+  box-shadow: 0 2px 2px 2px gray; 
+  text-align: center;
+}
+.icon-img1{
+  padding-top: 30px;
+}
+.course-heading2{
+  padding-top: 20px;
+  font-size: 14px;
+}
+
+/* SYLLABUS MENTOR */
+
+.main-syllabus{
+  background-color: white;
+  text-align: center;
+}
+.syllabus-heading1{
+  color: #343F52;
+  padding-top: 20px;
+  font-size: 2em;
+}
+.imgs{
+  margin-top: 20px;
+  height: 400px;
+  width: 300px;
+  background-size: 300px 400px;
+}
+.syllubs-imgs{
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+.back-img1{
+  background-image: url('/img/image1.png');
+}
+.back-img2{
+  background-image: url('/img/piyush_jinjala.png');
+}
+.back-img3{
+  background-image: url('/img/jemishlakhani.png');
+}
+.back-img4{
+  background-image: url('/img/mohit_rajput.jfif');
+}
+.syllubs-detail{
+  height: 180px;
+  background: linear-gradient(to bottom, #778E9C, #093A58);
+  margin-top: 220px;
+  opacity: 90%;
+}
+.syllubs-heading1{
+  font-size: 24px;
+  font-weight: normal;
+}
+
+
+/* IFRAME SECTION */
+
+
+.span1{
+  background-color: rgb(234, 232, 232);
+  
+}
+.detail-iframe{
+  margin-top: 50px;
+  display: flex;
+  min-height: 500px;
+  justify-content: space-around;
+  align-items: center;
+}
+
+
+.right-iframe{
+  width: 40%;
+}
+ @media (max-width:1400px) {
+
+  .detail-iframe{
+      
+    flex-direction: column;
+
+  }
+} 
+@media (max-width:882px){
+  .details-ifrme{
+    max-width: 100px;
+  }
+}
+.left-iframe{
+  width: 50%;
+}
+.list-details{
+ display: flex;
+ flex-wrap: wrap;
+ column-gap: 80px;
+}
+.columan1-heading1{
+  font-size: 3em;
+  color: #343F52 ;
+}
+.columan1-prg1{
+  padding-top: 10px;
+  color: #59606e;
+  font-size: 1em;
+  letter-spacing: 1px;
+}
+.columan1-span1{
+  color: red;
+}
+.fa-circle-check{
+  color: rgb(139, 139, 216);
+  padding-right: 20px;
+}
+.column1{
+  width: 40%;
+  line-height: 25px;
+}
+.column1 span{
+  color: rgb(53, 53, 53);
+}
+/* GUJARAT 1 */
+
+.main-gujarat1{
+  display: flex;
+  margin-top: 50px;
+  min-height: 500px;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #F5F5F5;
+}
+ @media (max-width:1400px) {
+
+  .main-gujarat1{
+      
+    flex-direction: column;
+
+  }
+} 
+@media (max-width:882px){
+  .gujarat-ifrme{
+    max-width: 100px;
+  }
+}
+.right-gujarat1{
+  width: 40%;
+}
+.gujarat1-prg1{
+  color: #343F52;
+  font-weight: 400;
+  font-size: 1.5em;
+}
+.gujarat1-heading1{
+  color: #343F52;
+  font-weight: 500;
+  font-size: 2.5em;
+  padding-top: 5px;
+}
+.gujarat1-prg2{
+color: #59606e;
+line-height: 25px;
+font-size: 1em;
+}
+.gujarat1-span1{
+  color: rgb(89, 89, 248);
+}
+.list-details1{
+ display: flex;
+ flex-wrap: wrap;
+ column-gap: 80px;
+}
+.gujarat1-column1{
+  width: 40%;
+  line-height: 35px;
+  color: #59606e;
+}
+.gujarat1-column1 i{
+  color: red;
+}
+.gujarat1-btn1{
+  height: 40px;
+  width: 100px;
+  border-radius: 10px;
+  border: none;
+  background-color: #02395A;
+  color: white;
+  margin: 20px;
+  font-size: 1em;
+  font-weight: 500;
+}
+.left-gujarat1{
+  width: 40%;
+}
+
+/* BRANCH LIST SECTION */
+
+
+.city-box{
+  margin-top: 20px;
+  height: 320px;
+  width: 300px;
+  border: 3px solid whitesmoke;
+  border-radius: 10px;
+}
+.city-img{
+  margin: 10px;
+  height: 200px;
+  width: 280px;
+  border-radius: 10px;
+}
+.branch-boxline1{
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 20px;
+  justify-content: center;
+}
+.branch-heading1{
+  padding-top: 20px;  
+  color: #343F52; 
+  text-align: center;
+  font-weight: bold;
+  font-size: 2em;
+}
+.img1{
+background-image: url('/img/amreli.png');
+}
+.img2{
+  background-image: url('/img/a\'bad.png');
+}
+.img3{
+  background-image: url('/img/rajkot.png');
+}
+.img4{
+  background-image: url('/img/amreli.png');
+}
+.img5{
+  background-image: url('/img/anand.png');
+}
+.img6{
+  background-image: url('/img/bhavanagar.png');
+}
+.img7{
+  background-image: url('/img/navsari.png');
+}
+.img8{
+  background-image: url('/img/gandhinagar-1.jpg');
+}
+.img9{
+  background-image: url('/img/bharuch.jpg');
+}
+.city-details{
+  text-align: center;
+}
+
+/* TREANDING COURSES */
+.heading1{
+  font-size: 24px;
+  font-weight: normal;
+}
+.btn-view{
+  padding: 5px;
+  border-radius: 5px;
+  letter-spacing: 2px;
+  border: 1px solid grey;
+}
+.main-trending{
+  min-height: 500px;
+  align-items: center;
+}
+.trending-heading1{
+  padding-top: 30px;
+  text-align: center;
+}
+.trending-courses{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 5px;
+}
+.courses-details p{
+  color: #2D5891;
+  font-weight: 600;
+}
+.courses-details h1{
+  color: #343F52;
+  font-weight: 700;
+}
+.courses-details button {
+  background-color: #02395A;
+  color: white;
+  font-weight: 500;
+}
+.courses-box{
+  margin-top: 20px;
+  height: 360px;
+  width: 300px;
+  border: 3px solid whitesmoke;
+  border-radius: 10px;
+}
+.courses-img{
+  margin: 10px;
+  height: 200px;
+  width: 280px;
+  background-size: 280px 200px;
+  border-radius: 10px;
+}
+.course-photo1{
+  background-image: url('/img/android-development.jpg');
+}
+.course-photo2{
+  background-image: url('/img/animation.jpg');
+}
+.course-photo3{
+  background-image: url('/img/game-design.jpg');
+}
+.course-photo4{
+  background-image: url('/img/graphics-design.jpg');
+}
+.course-photo5{
+  background-image: url('/img/web-development.jpg');
+}
+.courses-details{
+  text-align: center;
+  padding-top:10px;
+}
+
+/* WORLD BEST */
+
+.main-world{
+  background-color: #F5F5F5;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  min-height: 500px;
+  width: 100%;
+}
+ @media (max-width:1400px) {
+
+  .main-world{
+      
+    flex-direction: column;
+    /* min-height: 500px; */
+
+  }
+} 
+.world-heading1{
+  color: #343F52;
+  font-size: 2em;
+}
+.world-prg1{
+  color: #505e78;
+  font-size: 1em;
+}
+.world-details{
+  width: 20%;
+}
+.main-photos{
+  width: 60%;
+}
+
+@media (max-width:882px){
+  .world{
+    max-width: 100px;
+  }
+}
+
+.row1-imgs{
+  display: flex;
+  flex-wrap: wrap;
+}
+.row2-imgs{
+  display: flex;
+  flex-wrap: wrap;
+}
+.world-img1{
+  border-radius: 10px;
+  margin-top: 40px;
+  margin-right: 20px;
+}
+.world-img2{
+  border-radius: 10px;
+  margin-left: 20px;
+}
+.world-img3{
+  border-radius: 10px;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+.world-img4{
+  border-radius: 10px;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+.world-img5{
+  border-radius: 10px;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+
+/* VALUEABLE REVIWES */
+
+.review-main{
+  padding-bottom: 20px ;
+}
+.reviews-section {
+  padding: 40px 20px;
+  background-color: #f5f5f5;
+}
+
+.section-heading h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.section-heading h1 span {
+  color: #e63946; 
+}
+
+.review-box {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Flex layout for header */
+
+.review-heading1{
+  padding: 20px 0px;
+  text-align: center;
+}
+.review-heading1 h1{
+  color: red;
+}
+.review-heading1 span{
+  color: #343F52;
+}
+.reviws-name{
+  display: flex;
+  justify-content: center;
+  padding-bottom: 10px;
+}
+.review-img{
+  width: 100px;
+  height: 100px;
+  background-image: url('./img/Himanshu-Kachhadiya.jpeg');
+  background-position: center center;
+  background-size: 100px 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.review-details h1 {
+  margin-top: 10px;
+  font-size: 24px;
+}
+.fa-star{
+  color: yellow;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+
+  .review-img{
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .review-box {
+    padding: 15px;
+  }
+}
+
+
+/* FOOTER SECTION */
+
+footer {
+  background-color: #181c20;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 40px 20px 10px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-box {
+  flex: 1 1 200px;
+}
+
+.footer-box h3 {
+  margin-bottom: 10px;
+  border-bottom: 2px solid white;
+  padding-bottom: 5px;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin-bottom: 8px;
+  color: #ccc;
+  cursor: pointer;
+}
+.footer-box ul li .fa-caret-right{
+  color: red;
+}
+
+.footer-box ul li:hover {
+  color: white;
+}
+
+.branches {
+  margin-left: 15px;
+}
+
+.social-icons a i {
+  color: white;
+  font-size: 25px;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  color: #ccc;
+  margin: 0;
+}
+
+.cert-link {
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.cert-link:hover {
+  text-decoration: underline;
+}
+
+.whatsapp-float img {
+  width: 40px;
+  height: 40px;
+}
+
+/* <link rel="stylesheet" href="styles.css" />
+<div class="container">Responsive content</div>
+
+<div>
+  <a href=".style.css" rel="stylesheet">
+
+</div> */
